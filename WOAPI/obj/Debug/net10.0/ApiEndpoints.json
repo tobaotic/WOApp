@@ -1,0 +1,93 @@
+[
+  {
+    "ContainingType": "WOAPI.Controllers.PartnerController",
+    "Method": "CreatePartner",
+    "RelativePath": "Partner",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "partner",
+        "Type": "WOAPI.Models.Partner",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WOAPI.Controllers.PartnerController",
+    "Method": "GetById",
+    "RelativePath": "Partner/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WOAPI.Controllers.PartnerController",
+    "Method": "GetAll",
+    "RelativePath": "Partner/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WOAPI.Controllers.PoliciesController",
+    "Method": "CreatePolicy",
+    "RelativePath": "Policies",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "policy",
+        "Type": "WOAPI.Models.Policy",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WOAPI.Controllers.PoliciesController",
+    "Method": "GetPolicy",
+    "RelativePath": "Policies/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "GetPolicy"
+  },
+  {
+    "ContainingType": "WOAPI.Controllers.PoliciesController",
+    "Method": "GetPoliciesByPartnerId",
+    "RelativePath": "Policies/by-partner/{partnerId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "partnerId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
